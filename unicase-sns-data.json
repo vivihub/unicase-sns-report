@@ -517,6 +517,12 @@
       "followers": 8944,
       "following": 4,
       "posts": 325
+    },
+    {
+      "date": "2026-12-12",
+      "followers": 9005,
+      "following": 4,
+      "posts": 326
     }
   ],
   "known_posts": [
@@ -638,15 +644,23 @@
     "DgrvJ7mgXA6",
     "DguYitIgddx",
     "DguW_a3gdxO",
-    "Dgw5IwsCTbC"
+    "Dgw5IwsCTbC",
+    "DgzduESgolV"
   ],
   "feed": [
+    {
+      "date": "2026-12-12",
+      "code": "DgzduESgolV",
+      "kind": "post",
+      "url": "https://www.instagram.com/unicase_jp/p/DgzduESgolV/",
+      "isNew": true
+    },
     {
       "date": "2026-12-11",
       "code": "Dgw5IwsCTbC",
       "kind": "post",
       "url": "https://www.instagram.com/unicase_jp/p/Dgw5IwsCTbC/",
-      "isNew": true
+      "isNew": false
     },
     {
       "date": "2026-12-10",
@@ -912,13 +926,6 @@
       "code": "DeWZQFkDJqC",
       "kind": "post",
       "url": "https://www.instagram.com/unicase_jp/p/DeWZQFkDJqC/",
-      "isNew": false
-    },
-    {
-      "date": "2026-10-14",
-      "code": "DeTtp2ODQci",
-      "kind": "post",
-      "url": "https://www.instagram.com/unicase_jp/p/DeTtp2ODQci/",
       "isNew": false
     }
   ]
