@@ -246,3 +246,8 @@
 ## 2026-12-16
 
 - https://www.instagram.com/unicase_jp/p/Dg9w7gZD6jc/
+
+## 2026-12-17
+
+- https://www.instagram.com/unicase_jp/p/Dg_ln2nGSZ0/
+- https://www.instagram.com/unicase_jp/p/DhAYOu1GC11/

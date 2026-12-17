@@ -547,6 +547,12 @@
       "followers": 9221,
       "following": 4,
       "posts": 330
+    },
+    {
+      "date": "2026-12-17",
+      "followers": 9266,
+      "following": 4,
+      "posts": 332
     }
   ],
   "known_posts": [
@@ -673,15 +679,31 @@
     "Dg2CgSGjOEY",
     "Dg4nT9SnA7c",
     "Dg7MFnqkrHA",
-    "Dg9w7gZD6jc"
+    "Dg9w7gZD6jc",
+    "Dg_ln2nGSZ0",
+    "DhAYOu1GC11"
   ],
   "feed": [
+    {
+      "date": "2026-12-17",
+      "code": "Dg_ln2nGSZ0",
+      "kind": "post",
+      "url": "https://www.instagram.com/unicase_jp/p/Dg_ln2nGSZ0/",
+      "isNew": true
+    },
+    {
+      "date": "2026-12-17",
+      "code": "DhAYOu1GC11",
+      "kind": "post",
+      "url": "https://www.instagram.com/unicase_jp/p/DhAYOu1GC11/",
+      "isNew": true
+    },
     {
       "date": "2026-12-16",
       "code": "Dg9w7gZD6jc",
       "kind": "post",
       "url": "https://www.instagram.com/unicase_jp/p/Dg9w7gZD6jc/",
-      "isNew": true
+      "isNew": false
     },
     {
       "date": "2026-12-15",
@@ -940,20 +962,6 @@
       "code": "DfCM2I1PFKG",
       "kind": "reel",
       "url": "https://www.instagram.com/unicase_jp/reel/DfCM2I1PFKG/",
-      "isNew": false
-    },
-    {
-      "date": "2026-10-17",
-      "code": "DejRMUOAc2V",
-      "kind": "post",
-      "url": "https://www.instagram.com/unicase_jp/p/DejRMUOAc2V/",
-      "isNew": false
-    },
-    {
-      "date": "2026-10-16",
-      "code": "DegsZ2mATgf",
-      "kind": "post",
-      "url": "https://www.instagram.com/unicase_jp/p/DegsZ2mATgf/",
       "isNew": false
     }
   ]
