@@ -553,6 +553,12 @@
       "followers": 9266,
       "following": 4,
       "posts": 332
+    },
+    {
+      "date": "2026-12-18",
+      "followers": 9304,
+      "following": 4,
+      "posts": 332
     }
   ],
   "known_posts": [
@@ -689,14 +695,14 @@
       "code": "Dg_ln2nGSZ0",
       "kind": "post",
       "url": "https://www.instagram.com/unicase_jp/p/Dg_ln2nGSZ0/",
-      "isNew": true
+      "isNew": false
     },
     {
       "date": "2026-12-17",
       "code": "DhAYOu1GC11",
       "kind": "post",
       "url": "https://www.instagram.com/unicase_jp/p/DhAYOu1GC11/",
-      "isNew": true
+      "isNew": false
     },
     {
       "date": "2026-12-16",
