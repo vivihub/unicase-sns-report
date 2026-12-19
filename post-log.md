@@ -251,3 +251,8 @@
 
 - https://www.instagram.com/unicase_jp/p/Dg_ln2nGSZ0/
 - https://www.instagram.com/unicase_jp/p/DhAYOu1GC11/
+
+## 2026-12-19
+
+- https://www.instagram.com/unicase_jp/reel/DhFU-xWRGBs/
+- https://www.instagram.com/unicase_jp/p/DhFRiE5FO_b/
